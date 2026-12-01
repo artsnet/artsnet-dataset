@@ -542,6 +542,14 @@
         "ja": "ドラム",
         "en": "Drums"
       }
+    },
+    {
+      "slug": "violin",
+      "category": "sound",
+      "label": {
+        "ja": "ヴァイオリン",
+        "en": "Violin"
+      }
     }
   ]
 }
