@@ -368,6 +368,22 @@
       }
     },
     {
+      "slug": "synth-pop",
+      "category": "genre",
+      "label": {
+        "ja": "シンセポップ",
+        "en": "Synth-pop"
+      }
+    },
+    {
+      "slug": "dark-pop",
+      "category": "genre",
+      "label": {
+        "ja": "ダークポップ",
+        "en": "Dark pop"
+      }
+    },
+    {
       "slug": "reflective",
       "category": "mood",
       "label": {
