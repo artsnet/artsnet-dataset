@@ -384,6 +384,14 @@
       }
     },
     {
+      "slug": "gothic",
+      "category": "genre",
+      "label": {
+        "ja": "ゴシック",
+        "en": "Gothic"
+      }
+    },
+    {
       "slug": "reflective",
       "category": "mood",
       "label": {
