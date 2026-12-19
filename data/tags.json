@@ -392,6 +392,22 @@
       }
     },
     {
+      "slug": "disco",
+      "category": "genre",
+      "label": {
+        "ja": "ディスコ",
+        "en": "Disco"
+      }
+    },
+    {
+      "slug": "funk",
+      "category": "genre",
+      "label": {
+        "ja": "ファンク",
+        "en": "Funk"
+      }
+    },
+    {
       "slug": "reflective",
       "category": "mood",
       "label": {
