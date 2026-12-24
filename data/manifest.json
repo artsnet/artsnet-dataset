@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-23T05:34:44.159Z",
+  "generatedAt": "2026-12-24T05:38:32.319Z",
   "source": {
     "api": "https://artsnet.com/api/v1",
     "songsEndpoint": "https://artsnet.com/api/v1/songs",
@@ -36,7 +36,7 @@
     },
     "artsnet.sqlite": {
       "bytes": 176128,
-      "sha256": "357505b12764cd05af482cd16e88ffd38a2dfe6ccd7c3596f9e1c1f7d272b619"
+      "sha256": "97f04c271811aaa4f9c556861082ec0a711d9e385f88969602302d303144274a"
     }
   }
 }
