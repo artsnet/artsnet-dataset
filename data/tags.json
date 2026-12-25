@@ -408,6 +408,14 @@
       }
     },
     {
+      "slug": "grunge",
+      "category": "genre",
+      "label": {
+        "ja": "グランジ",
+        "en": "Grunge"
+      }
+    },
+    {
       "slug": "reflective",
       "category": "mood",
       "label": {
