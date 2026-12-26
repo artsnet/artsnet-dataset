@@ -416,6 +416,14 @@
       }
     },
     {
+      "slug": "wagakki-rock",
+      "category": "genre",
+      "label": {
+        "ja": "和楽器ロック",
+        "en": "Japanese traditional instrument rock"
+      }
+    },
+    {
       "slug": "reflective",
       "category": "mood",
       "label": {
