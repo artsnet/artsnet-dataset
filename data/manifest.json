@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T06:09:32.418Z",
+  "generatedAt": "2027-01-02T05:38:15.429Z",
   "source": {
     "api": "https://artsnet.com/api/v1",
     "songsEndpoint": "https://artsnet.com/api/v1/songs",
@@ -13,30 +13,30 @@
     "covers": "Artsnet's editorial descriptions, tags, descriptors and performer candidate rationales"
   },
   "counts": {
-    "songs": 93,
+    "songs": 92,
     "byStatus": {
-      "noticed": 93
+      "noticed": 92
     },
     "byLanguage": {
       "en": 38,
-      "ja": 55
+      "ja": 54
     },
-    "withYoutubeSource": 93,
+    "withYoutubeSource": 92,
     "withPerformerCandidates": 0,
-    "tags": 75
+    "tags": 76
   },
   "files": {
     "songs.jsonl": {
-      "bytes": 139065,
-      "sha256": "deab74fb4f8d891f0e242b823ae8ce9f4ac227895d510944e3c16a892489ae1a"
+      "bytes": 137702,
+      "sha256": "d04b9fb7e7dffa86dcbc68f5ac3edd7f87fda8020f082df9625426983a784f59"
     },
     "tags.json": {
-      "bytes": 11815,
-      "sha256": "a83e4576d92ac03d771b5567a2a4c94d9179a0de560ab1b927b3a0deda4b8ad1"
+      "bytes": 11958,
+      "sha256": "d04b7982af4987eb97b1358adb3c8a110128acfcebeff7884009574ef45cae39"
     },
     "artsnet.sqlite": {
       "bytes": 192512,
-      "sha256": "9f7c712adba620a0357324f2de6bc8d1c927a333f024c1e99674c60a9113d95e"
+      "sha256": "49aebed7f5ae35c809b0078217e6c9cde66ac8eeb7e4ebf8999b070d87c41333"
     }
   }
 }

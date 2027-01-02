@@ -606,6 +606,14 @@
         "ja": "ヴァイオリン",
         "en": "Violin"
       }
+    },
+    {
+      "slug": "shamisen",
+      "category": "sound",
+      "label": {
+        "ja": "三味線",
+        "en": "Shamisen"
+      }
     }
   ]
 }
